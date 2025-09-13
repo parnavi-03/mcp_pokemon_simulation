@@ -1,0 +1,127 @@
+[
+  {
+    "winner": "Raichu",
+    "log": [
+      "\u2694\ufe0f Battle begins between Raichu and Pikachu!",
+      "\u26a1 Raichu is faster and will move first.",
+      "Raichu used Slam but missed!",
+      "Pikachu used Mega-punch (Normal type) against Raichu (Electric), dealing 37 damage. \u27a1 It's normally effective.",
+      "Raichu used Mega-kick but missed!",
+      "Pikachu used Double-kick (Fighting type) against Raichu (Electric), dealing 15 damage. \u27a1 It's normally effective.",
+      "Raichu used Slam (Normal type) against Pikachu (Electric), dealing 81 damage. \u27a1 It's normally effective.",
+      "\ud83d\udc80 Pikachu fainted! Raichu wins!"
+    ]
+  },
+  {
+    "winner": "Nidoking",
+    "log": [
+      "\u2694\ufe0f Battle begins between Nidoking and Raichu!",
+      "\u26a1 Raichu is faster and will move first.",
+      "Raichu used Slam (Normal type) against Nidoking (Poison/Ground), dealing 43 damage. \u27a1 It's normally effective.",
+      "Nidoking used Ice-punch (Ice type) against Raichu (Electric), dealing 63 damage. \u27a1 It's normally effective.",
+      "\ud83d\udc80 Raichu fainted! Nidoking wins!"
+    ]
+  },
+  {
+    "winner": "Nidoking",
+    "log": [
+      "\u2694\ufe0f Battle begins between Nidoking and Chandelure!",
+      "\u26a1 Nidoking is faster and will move first.",
+      "Nidoking used Fire-punch (Fire type) against Chandelure (Ghost/Fire), dealing 19 damage. \ud83d\udca7 It's not very effective...",
+      "Chandelure used Fire-spin (Fire type) against Nidoking (Poison/Ground), dealing 13 damage. \u27a1 It's normally effective.",
+      "Nidoking used Thunder-punch (Electric type) against Chandelure (Ghost/Fire), dealing 39 damage. \u27a1 It's normally effective.",
+      "Chandelure used Ember (Fire type) against Nidoking (Poison/Ground), dealing 14 damage. \u27a1 It's normally effective.",
+      "Nidoking used Fire-punch (Fire type) against Chandelure (Ghost/Fire), dealing 19 damage. \ud83d\udca7 It's not very effective...",
+      "\ud83d\udc80 Chandelure fainted! Nidoking wins!"
+    ]
+  },
+  {
+    "winner": "Clefable",
+    "log": [
+      "\u2694\ufe0f Battle begins between Nidoking and Clefable!",
+      "\u26a1 Nidoking is faster and will move first.",
+      "Nidoking used Fire-punch (Fire type) against Clefable (Fairy), dealing 48 damage. \u27a1 It's normally effective.",
+      "Clefable used Pound (Normal type) against Nidoking (Poison/Ground), dealing 18 damage. \u27a1 It's normally effective.",
+      "\ud83d\udc80 Nidoking fainted! Clefable wins!"
+    ]
+  },
+  {
+    "winner": "Alakazam",
+    "log": [
+      "\u2694\ufe0f Battle begins between Raichu and Alakazam!",
+      "\u26a1 Alakazam is faster and will move first.",
+      "\ud83c\udfc6 Alakazam wins the battle!"
+    ]
+  },
+  {
+    "winner": "Raichu",
+    "log": [
+      "\u2694\ufe0f Battle begins between Raichu and Pikachu!",
+      "\u26a1 Raichu is faster and will move first.",
+      "Raichu used Thunder-punch (Electric type) against Pikachu (Electric), dealing 38 damage. \ud83d\udca7 It's not very effective...",
+      "\ud83d\udc80 Pikachu fainted! Raichu wins!"
+    ]
+  },
+  {
+    "winner": "Toxicroak",
+    "log": [
+      "\u2694\ufe0f Battle begins between Toxicroak and Nidoking!",
+      "\u26a1 Toxicroak is faster and will move first.",
+      "Toxicroak used Ice-punch (Ice type) against Nidoking (Poison/Ground), dealing 94 damage. \u26a1 It's super effective!",
+      "\ud83d\udc80 Nidoking fainted! Toxicroak wins!"
+    ]
+  },
+  {
+    "winner": "Venusaur",
+    "log": [
+      "\u2694\ufe0f Battle begins between Venusaur and Pikachu!",
+      "\u26a1 Pikachu is faster and will move first.",
+      "Pikachu used Double-kick (Fighting type) against Venusaur (Grass/Poison), dealing 5 damage. \ud83d\udca7 It's not very effective...",
+      "Venusaur used Vine-whip (Grass type) against Pikachu (Electric), dealing 42 damage. \u27a1 It's normally effective.",
+      "\ud83d\udc80 Pikachu fainted! Venusaur wins!"
+    ]
+  },
+  {
+    "winner": "Nidoking",
+    "log": [
+      "\u2694\ufe0f Battle begins between Nidoking and Clefable!",
+      "\u26a1 Nidoking is faster and will move first.",
+      "Nidoking used Mega-punch (Normal type) against Clefable (Fairy), dealing 51 damage. \u27a1 It's normally effective.",
+      "Clefable used Ice-punch (Ice type) against Nidoking (Poison/Ground), dealing 64 damage. \u26a1 It's super effective!",
+      "Nidoking used Mega-punch (Normal type) against Clefable (Fairy), dealing 102 damage. \ud83d\udd25 Critical hit! \u27a1 It's normally effective.",
+      "\ud83d\udc80 Clefable fainted! Nidoking wins!"
+    ]
+  },
+  {
+    "winner": "Chandelure",
+    "log": [
+      "\u2694\ufe0f Battle begins between Chandelure and Nidoking!",
+      "\u26a1 Nidoking is faster and will move first.",
+      "Nidoking used Ice-punch (Ice type) against Chandelure (Ghost/Fire), dealing 19 damage. \ud83d\udca7 It's not very effective...",
+      "Chandelure used Fire-spin (Fire type) against Nidoking (Poison/Ground), dealing 13 damage. \u27a1 It's normally effective.",
+      "Nidoking used Pay-day (Normal type) against Chandelure (Ghost/Fire), dealing 1 damage. \u274c It had no effect!",
+      "Chandelure used Solar-beam (Grass type) against Nidoking (Poison/Ground), dealing 39 damage. \u27a1 It's normally effective.",
+      "\ud83d\udc80 Nidoking fainted! Chandelure wins!"
+    ]
+  },
+  {
+    "winner": "Nidoking",
+    "log": [
+      "\u2694\ufe0f Battle begins between Pikachu and Nidoking!",
+      "\u26a1 Pikachu is faster and will move first.",
+      "Pikachu used Mega-punch (Normal type) against Nidoking (Poison/Ground), dealing 27 damage. \u27a1 It's normally effective.",
+      "Nidoking used Fire-punch (Fire type) against Pikachu (Electric), dealing 86 damage. \u27a1 It's normally effective.",
+      "\ud83d\udc80 Pikachu fainted! Nidoking wins!"
+    ]
+  },
+  {
+    "winner": "Toxicroak",
+    "log": [
+      "\u2694\ufe0f Battle begins between Nidoking and Toxicroak!",
+      "\u26a1 Nidoking is faster and will move first.",
+      "Nidoking used Fire-punch (Fire type) against Toxicroak (Poison/Fighting), dealing 53 damage. \u27a1 It's normally effective.",
+      "Toxicroak used Ice-punch (Ice type) against Nidoking (Poison/Ground), dealing 94 damage. \u26a1 It's super effective!",
+      "\ud83d\udc80 Nidoking fainted! Toxicroak wins!"
+    ]
+  }
+]
